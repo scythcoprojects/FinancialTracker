@@ -1,0 +1,33 @@
+# Privacy Policy for SmartFinance
+**Last Updated:** June 14, 2026
+
+This Privacy Policy describes how **SmartFinance**, operated by an individual developer, collects, uses, shares, and protects user information when you use our mobile application distributed via the Google Play Store.
+
+### 1. Information We Collect
+* **Authentication Data:** When signing in via Google Single Sign-On (SSO), we access your Name, Email address, Profile Photo URL, and Last Login timestamp to uniquely manage your account profile.
+* **Financial Data:** Your financial transactions, budgets, account configurations, and spending categories are processed and stored locally on your physical device. This data is not uploaded to any independent server owned by the developer.
+
+### 2. Android Device Permissions
+To provide full application functionality, SmartFinance requests access to the following device hardware and systems. All data accessed remains local to your device:
+* **Location:** Used strictly to allow you to tag financial transactions geographically.
+* **Camera:** Used to capture physical paper receipts inside the application.
+* **Storage/Photos:** Used to select saved gallery images of receipts and securely write local SQLite tracking databases.
+
+### 3. Google Drive Integration
+SmartFinance utilizes your personal, authenticated Google Drive space to manage cloud backups. Backup snapshots are encrypted and synced directly between your device and your personal cloud storage. The developer does not host, own, manage, or have any auxiliary access to this backup directory.
+
+### 4. Third-Party Services & Advertising
+The application integrates compliant third-party software development kits (SDKs) which may collect information used to identify you in alignment with their separate privacy frameworks:
+* **Google Firebase:** Used for secure account token authentication and core cloud handshakes.
+* **Google AdMob:** Used to render relevant and personalized advertisements within the interface.
+
+### 5. Premium Subscriptions & Billing
+All premium user membership parameters are handled and securely executed via the official **Google Play Billing** system. No raw financial data, credit card logs, or identity payment strings are processed, handled, or visible to the developer.
+
+### 6. Account Deletion & Data Retention
+You have absolute control over your digital footprint. You may cleanly delete your login profile and completely erase all localized databases instantly using the "Delete Account" button within the Application Settings window.
+
+### 7. Contact Information
+If you have any underlying inquiries, security concerns, or feature requests regarding this privacy roadmap, please reach out via email:
+
+* **Support Email:** scythco.projects@email.com
